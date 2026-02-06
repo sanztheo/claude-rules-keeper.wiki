@@ -15,6 +15,7 @@ curl -fsSL https://raw.githubusercontent.com/sanztheo/claude-rules-keeper/main/i
 - [[CLI Reference]] - The `crk` command-line tool
 - [[Configuration]] - Settings and customization
 - [[FAQ]] - Common questions
+- [[Changelog]] - Release history and bug fixes
 
 ## Overview
 
